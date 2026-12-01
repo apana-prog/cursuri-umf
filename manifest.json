@@ -1,5 +1,5 @@
 {
-  "construit": "2026-11-30",
+  "construit": "2026-12-01",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -502,7 +502,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 136,
+      "afirmatii_publicate": 142,
       "titlu": {
         "ro": "Istoria sănătății publice și a sistemului de sănătate din România",
         "en": ""
@@ -516,13 +516,14 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 3,
+      "unitati_publicate": 4,
       "unitati_total": 4,
       "amprente": {
         "ro": {
           "C13": "e4b74e3c0a9977a6",
           "C14": "e97956e70005c172",
-          "C15": "319508808136f1d7"
+          "C15": "319508808136f1d7",
+          "C16": "b0e1f3203a813332"
         }
       }
     },
@@ -587,10 +588,12 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 0,
+      "unitati_publicate": 1,
       "unitati_total": 7,
       "amprente": {
-        "ro": {}
+        "ro": {
+          "C01": "a3b0294c8218f6ae"
+        }
       }
     },
     {
