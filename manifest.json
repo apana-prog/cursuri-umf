@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-02",
+  "construit": "2026-12-03",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -452,7 +452,7 @@
     },
     {
       "cod": "HEOR_PLAN",
-      "pagini": 31,
+      "pagini": 32,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” Cluj-Napoca",
@@ -462,7 +462,7 @@
         "ro": "Masteratul „Health Economics and Outcomes Research” (Economia sănătății și cercetarea rezultatelor clinice), anul I, semestrul I",
         "en": "Master's programme in Health Economics and Outcomes Research, year I, semester I"
       },
-      "afirmatii_publicate": 89,
+      "afirmatii_publicate": 85,
       "titlu": {
         "ro": "Planificarea în sănătate",
         "en": "Planning for Health"
@@ -477,13 +477,12 @@
         "en": "How health services are planned for a population and for an organisation: what planning is and who does it, the social and health system context in Romania, the need, demand and utilisation of services, community needs assessment, the planning process and the planning audit, the business plan, strategic and marketing planning. Four modules of 4 hours each (two in the classroom, two online), each built around a single case; the practical activities, individual and in teams, take place outside class hours, with mentoring on request."
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 3,
+      "unitati_publicate": 2,
       "unitati_total": 7,
       "amprente": {
         "ro": {
           "C01": "bdd6931e02fd6242",
-          "C02": "22123fb82a00ffe7",
-          "C03": "142611048b3b677c"
+          "C02": "22123fb82a00ffe7"
         },
         "en": {
           "C01": "eb54294820d91282",
@@ -493,7 +492,7 @@
     },
     {
       "cod": "REZ_ISSR",
-      "pagini": 14,
+      "pagini": 15,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -567,7 +566,7 @@
     },
     {
       "cod": "OPT_DOCTORCEO",
-      "pagini": 8,
+      "pagini": 9,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
@@ -629,7 +628,7 @@
         "ro": {
           "C01": "b18bca40e93f0f3c",
           "C02": "5e328aa8705c7283",
-          "C03": "0d7938835d5b0ff3"
+          "C03": "8143fc3650a9e1a3"
         }
       }
     }
