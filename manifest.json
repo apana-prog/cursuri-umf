@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-04",
+  "construit": "2026-12-05",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -422,7 +422,7 @@
       "program": {
         "ro": "Medicină, anul VI — seria care începe la 3 decembrie 2026"
       },
-      "afirmatii_publicate": 49,
+      "afirmatii_publicate": 118,
       "titlu": {
         "ro": "Sănătate publică și management"
       },
@@ -572,7 +572,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 96,
+      "afirmatii_publicate": 142,
       "titlu": {
         "ro": "Viitorul sănătății publice globale",
         "en": ""
@@ -642,7 +642,7 @@
         "ro": "Medicină, anul II — disciplină opțională",
         "en": "[TO COMPLETE]"
       },
-      "afirmatii_publicate": 174,
+      "afirmatii_publicate": 216,
       "titlu": {
         "ro": "Big Pharma: Salvator sau Prădător? Economia și Etica Medicamentelor Tale"
       },
@@ -667,7 +667,7 @@
     },
     {
       "cod": "ATMS_M5",
-      "pagini": 16,
+      "pagini": 17,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -677,7 +677,7 @@
         "ro": "Atestatul de management al serviciilor de sănătate, Modulul 5 (8 ore de curs)",
         "en": "Health Services Management Certificate, Module 5"
       },
-      "afirmatii_publicate": 9,
+      "afirmatii_publicate": 72,
       "titlu": {
         "ro": "Bazele managementului",
         "en": "Foundations of Management"
@@ -691,11 +691,12 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 1,
+      "unitati_publicate": 2,
       "unitati_total": 8,
       "amprente": {
         "ro": {
-          "C01": "b60400fa6f29fdd3"
+          "C01": "b60400fa6f29fdd3",
+          "C02": "d930c8176c87ac49"
         }
       }
     }
