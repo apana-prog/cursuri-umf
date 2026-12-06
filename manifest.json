@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-05",
+  "construit": "2026-12-06",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -367,9 +367,9 @@
           "LP01": "b0af482ace50516d",
           "C02": "1b093fcf4e32ab4f",
           "LP02": "be701f0209e67211",
-          "C03": "51f0d2fdd7c15d6c",
+          "C03": "1fc8a7c1177a50f8",
           "LP03": "9d7fa19359ac20d7",
-          "C04": "6210de95c27ecb7e",
+          "C04": "8be13fe7826135cf",
           "LP04": "b6a0dd2c1cea4711",
           "C05": "50b1cc3e57f7e27b",
           "LP05": "91019d9a9c8d6f09",
@@ -390,9 +390,9 @@
           "LP01": "2161cf9e901a7738",
           "C02": "a27a4007afddf16c",
           "LP02": "0147deb6f149597f",
-          "C03": "66374c07868ab237",
+          "C03": "9d60b4f5db71b734",
           "LP03": "d5532491a3c8e225",
-          "C04": "5111bbc625f83e38",
+          "C04": "caf94e9fc9e16f94",
           "LP04": "e7a3ce6e814cff15",
           "C05": "723210955a250c45",
           "LP05": "82993f80b12c2b29",
@@ -525,7 +525,7 @@
     },
     {
       "cod": "REZ_ISSR",
-      "pagini": 15,
+      "pagini": 16,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -550,7 +550,7 @@
       },
       "an_universitar": "2026–2027",
       "unitati_publicate": 4,
-      "unitati_total": 4,
+      "unitati_total": 5,
       "amprente": {
         "ro": {
           "C13": "e4b74e3c0a9977a6",
@@ -562,7 +562,7 @@
     },
     {
       "cod": "REZ_VSPG",
-      "pagini": 15,
+      "pagini": 16,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -587,7 +587,7 @@
       },
       "an_universitar": "2026–2027",
       "unitati_publicate": 4,
-      "unitati_total": 4,
+      "unitati_total": 5,
       "amprente": {
         "ro": {
           "C07": "9abcea063990ca05",
@@ -599,7 +599,7 @@
     },
     {
       "cod": "OPT_DOCTORCEO",
-      "pagini": 9,
+      "pagini": 10,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
@@ -632,7 +632,7 @@
     },
     {
       "cod": "OPT_BIGPHARMA",
-      "pagini": 13,
+      "pagini": 14,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
@@ -677,7 +677,7 @@
         "ro": "Atestatul de management al serviciilor de sănătate, Modulul 5 (8 ore de curs)",
         "en": "Health Services Management Certificate, Module 5"
       },
-      "afirmatii_publicate": 72,
+      "afirmatii_publicate": 149,
       "titlu": {
         "ro": "Bazele managementului",
         "en": "Foundations of Management"
