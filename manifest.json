@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-07",
+  "construit": "2026-12-08",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -422,7 +422,7 @@
       "program": {
         "ro": "Medicină, anul VI — seria care începe la 3 decembrie 2026"
       },
-      "afirmatii_publicate": 118,
+      "afirmatii_publicate": 119,
       "titlu": {
         "ro": "Sănătate publică și management"
       },
@@ -434,12 +434,14 @@
         "ro": "Note de curs, lucrări practice și instrumente interactive pentru disciplina Sănătate publică și management (Medicină, anul VI)."
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 2,
+      "unitati_publicate": 4,
       "unitati_total": 21,
       "amprente": {
         "ro": {
           "C01": "f1e9b1f9bbf76e80",
-          "C02": "1b093fcf4e32ab4f"
+          "C02": "1b093fcf4e32ab4f",
+          "C03": "1086dca2dad31bd0",
+          "C04": "65f24ae683cc450c"
         }
       }
     },
@@ -535,7 +537,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 191,
+      "afirmatii_publicate": 197,
       "titlu": {
         "ro": "Istoria sănătății publice și a sistemului de sănătate din România",
         "en": ""
@@ -549,14 +551,15 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 4,
+      "unitati_publicate": 5,
       "unitati_total": 5,
       "amprente": {
         "ro": {
           "C13": "e4b74e3c0a9977a6",
           "C14": "e97956e70005c172",
           "C15": "319508808136f1d7",
-          "C16": "b0e1f3203a813332"
+          "C16": "b0e1f3203a813332",
+          "C17": "271cfaf4e81853af"
         }
       }
     },
@@ -609,7 +612,7 @@
         "ro": "Medicină, anul V, semestrul I — disciplină opțională",
         "en": "[TO COMPLETE]"
       },
-      "afirmatii_publicate": 80,
+      "afirmatii_publicate": 81,
       "titlu": {
         "ro": "Doctor CEO: Cum supraviețuiești și conduci în sistemul care te va epuiza"
       },
@@ -622,11 +625,12 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 1,
+      "unitati_publicate": 2,
       "unitati_total": 7,
       "amprente": {
         "ro": {
-          "C01": "a3b0294c8218f6ae"
+          "C01": "a3b0294c8218f6ae",
+          "C02": "e528d51e9062d819"
         }
       }
     },
