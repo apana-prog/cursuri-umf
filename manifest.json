@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-11",
+  "construit": "2026-12-12",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -111,13 +111,13 @@
       "unitati_total": 7,
       "amprente": {
         "ro": {
-          "C01": "83ed20cbde5fefd3",
-          "C02": "72955748094f3a99",
-          "C03": "4e8a43ebba4f8be1",
-          "C04": "1d635db455d39734",
-          "C05": "3ac470b98d402a45",
-          "C06": "c2e1b20abc55b3dc",
-          "C07": "1733ff5d80499ead"
+          "C01": "f0289df88f899a74",
+          "C02": "e953024892929faf",
+          "C03": "f106d96acd7d6ad8",
+          "C04": "de607abc2e3649bf",
+          "C05": "0db216152f4f9653",
+          "C06": "e61ffd7386c38961",
+          "C07": "873de4077a98a002"
         }
       }
     },
@@ -150,12 +150,12 @@
       "amprente": {
         "ro": {
           "C01": "72e8103804165a3b",
-          "C02": "45f80818eac285db",
+          "C02": "58a4e68a5c22155c",
           "C03": "092277bc926a497f",
           "C04": "0e99a258ae33bfde",
           "C05": "c1722460bfcccf52",
-          "C06": "fef6f0836159145d",
-          "C07": "ed1eee3aa5acb456"
+          "C06": "1fb6d1dca94486d1",
+          "C07": "1365c59ecf853f86"
         }
       }
     },
@@ -187,15 +187,15 @@
       "unitati_total": 10,
       "amprente": {
         "ro": {
-          "C01": "c1197eafc3833a46",
-          "C02": "e2f56fe2c7c126bc",
+          "C01": "0b16469b71edc1bb",
+          "C02": "ec3e257553bf53c7",
           "LP01": "5d7774b429640f5f",
-          "C03": "2e29ce889d742ee6",
+          "C03": "b2704800047b2c58",
           "LP02": "24d850048db5c32b",
-          "C04": "0efd7ac0eeeecdcf",
+          "C04": "6c19b760e7c2d5fd",
           "LP03": "8f2ea78367afcfc5",
-          "C05": "64a041f6f7a421af",
-          "C06": "008bf904d9305d85",
+          "C05": "cb7398ef98b9f3fa",
+          "C06": "f04ce99ed8fd896d",
           "C07": "c5208c84e11d354a"
         }
       }
@@ -231,13 +231,13 @@
       "amprente": {
         "ro": {
           "C01": "10fa9faf3b5691d0",
-          "LP01": "c612aa8f90872ea9",
+          "LP01": "cce70113ffd1c512",
           "C02": "9d51e93b094af762",
-          "LP02": "535d16b1f2fffd52",
-          "C03": "a8623eeb69ca86ab",
-          "LP03": "26fef84fbc5c8d6d",
+          "LP02": "5ea7bdf2c723fdd2",
+          "C03": "3de3a74d05268fcf",
+          "LP03": "a5c9e241ba690347",
           "C04": "d3b8117b72cf6d8a",
-          "LP04": "1ac95e0e706a3dbb"
+          "LP04": "c2118877197a0928"
         }
       }
     },
@@ -280,10 +280,10 @@
           "C04": "0e389520626a5d6c",
           "LP04": "74f1958c684a3bdc",
           "C05": "d127a8cf6a3ef86d",
-          "LP05": "118dde9d8711a381",
+          "LP05": "2275ad5fc5c0dc74",
           "C06": "4f5d492de6ff5b6b",
-          "LP06": "8d621dee50f59a49",
-          "C07": "7ba6ef4c398410e6",
+          "LP06": "fce18ff5c86d1963",
+          "C07": "3264027251c0c602",
           "LP07": "6f5db2d731631875"
         }
       }
@@ -365,7 +365,7 @@
         "ro": {
           "C01": "f1e9b1f9bbf76e80",
           "LP01": "b0af482ace50516d",
-          "C02": "1b093fcf4e32ab4f",
+          "C02": "a96b4201d943bd35",
           "LP02": "be701f0209e67211",
           "C03": "1fc8a7c1177a50f8",
           "LP03": "9d7fa19359ac20d7",
@@ -374,21 +374,21 @@
           "C05": "50b1cc3e57f7e27b",
           "LP05": "91019d9a9c8d6f09",
           "C06": "9a2fcc21920924a6",
-          "LP06": "5f54a7b8641bafbd",
+          "LP06": "23020d8206561689",
           "C07": "bf93e23576706d0e",
           "LP07": "869875f5abdc0fbc",
           "C08": "fd177a3d4ea85dee",
           "C09": "4de7766284d4f50c",
           "C10": "88a1e0b934368095",
-          "C11": "4a2a945bf176e879",
+          "C11": "bd022e013ec70ba7",
           "C12": "9437bf90bcc0dd25",
-          "C13": "68708fecd0509bc2",
-          "C14": "d744df78bc4c40fd"
+          "C13": "6eb23ab88da26587",
+          "C14": "c47bbc39572dadc0"
         },
         "fr": {
           "C01": "7dd9e4e0933a1d6a",
           "LP01": "2161cf9e901a7738",
-          "C02": "a27a4007afddf16c",
+          "C02": "5515bb58e1bb90cf",
           "LP02": "0147deb6f149597f",
           "C03": "9d60b4f5db71b734",
           "LP03": "d5532491a3c8e225",
@@ -397,16 +397,16 @@
           "C05": "723210955a250c45",
           "LP05": "302df035df50a11f",
           "C06": "b81efea744a52872",
-          "LP06": "b6e442a45aa068e0",
+          "LP06": "d86b09d1e9e7b06c",
           "C07": "cfeb4963c726f1da",
           "LP07": "8be951217c7e36dd",
           "C08": "85ae4236fceb1b66",
           "C09": "205535362f01a241",
           "C10": "1f84ea916b05b8e2",
-          "C11": "87453cca46f92e00",
+          "C11": "86549600631bee2a",
           "C12": "51ca1a627f94929d",
-          "C13": "ac3bedadbe7d05e3",
-          "C14": "1a92db773892f5cb"
+          "C13": "0189b094c979edbe",
+          "C14": "dfd4e1e46d8c358b"
         }
       }
     },
@@ -439,7 +439,7 @@
       "amprente": {
         "ro": {
           "C01": "f1e9b1f9bbf76e80",
-          "C02": "1b093fcf4e32ab4f",
+          "C02": "a96b4201d943bd35",
           "C03": "1086dca2dad31bd0",
           "C04": "65f24ae683cc450c"
         }
@@ -477,11 +477,11 @@
         "ro": {
           "C01": "9fcb0576e071b192",
           "C02": "214ec8055206ce79",
-          "LP01": "f7ff2735ceca7945",
-          "LP02": "830b18ad43e01ee4",
-          "LP03": "6591395278b853a2",
-          "LP04": "6ebbd6b98ded8d6e",
-          "LP05": "18676cfc6e9bedd9"
+          "LP01": "8c3ab93ced56df6c",
+          "LP02": "d432a1242febd1b3",
+          "LP03": "91ca4e05af3864af",
+          "LP04": "f02370c6eca641e9",
+          "LP05": "e8e924bd2ca3e64a"
         }
       }
     },
@@ -517,17 +517,17 @@
       "amprente": {
         "ro": {
           "C01": "bdd6931e02fd6242",
-          "C02": "22123fb82a00ffe7"
+          "C02": "841395618fcea41d"
         },
         "en": {
           "C01": "eb54294820d91282",
-          "C02": "d2f4066245a111c8"
+          "C02": "e2605ea8d5958f4f"
         }
       }
     },
     {
       "cod": "REZ_ISSR",
-      "pagini": 17,
+      "pagini": 18,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -552,20 +552,20 @@
       },
       "an_universitar": "2026–2027",
       "unitati_publicate": 5,
-      "unitati_total": 5,
+      "unitati_total": 6,
       "amprente": {
         "ro": {
-          "C13": "e4b74e3c0a9977a6",
-          "C14": "e97956e70005c172",
+          "C13": "92c1adc3bc25f435",
+          "C14": "6a3fd778aee15050",
           "C15": "319508808136f1d7",
-          "C16": "b0e1f3203a813332",
-          "C17": "271cfaf4e81853af"
+          "C16": "b5760d365b407519",
+          "C17": "11591e20907195e6"
         }
       }
     },
     {
       "cod": "REZ_VSPG",
-      "pagini": 17,
+      "pagini": 18,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -575,7 +575,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 143,
+      "afirmatii_publicate": 171,
       "titlu": {
         "ro": "Viitorul sănătății publice globale",
         "en": ""
@@ -590,20 +590,20 @@
       },
       "an_universitar": "2026–2027",
       "unitati_publicate": 5,
-      "unitati_total": 5,
+      "unitati_total": 6,
       "amprente": {
         "ro": {
-          "C07": "9abcea063990ca05",
-          "C08": "9c28531a29e531c0",
-          "C09": "c050c6809fe9d159",
-          "C10": "7b79401070555a92",
-          "C11": "5815963e9e965535"
+          "C07": "07703aaa960f5cb3",
+          "C08": "26d72f4102814cc8",
+          "C09": "432d4d8bd00b18c2",
+          "C10": "d940ec98b804ca08",
+          "C11": "da5c894376c1c593"
         }
       }
     },
     {
       "cod": "OPT_DOCTORCEO",
-      "pagini": 11,
+      "pagini": 12,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
@@ -630,14 +630,14 @@
       "unitati_total": 7,
       "amprente": {
         "ro": {
-          "C01": "a3b0294c8218f6ae",
+          "C01": "c8c6880c28707e20",
           "C02": "e528d51e9062d819"
         }
       }
     },
     {
       "cod": "OPT_BIGPHARMA",
-      "pagini": 15,
+      "pagini": 16,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
@@ -647,7 +647,7 @@
         "ro": "Medicină, anul II — disciplină opțională",
         "en": "[TO COMPLETE]"
       },
-      "afirmatii_publicate": 216,
+      "afirmatii_publicate": 247,
       "titlu": {
         "ro": "Big Pharma: Salvator sau Prădător? Economia și Etica Medicamentelor Tale"
       },
@@ -664,10 +664,10 @@
       "unitati_total": 7,
       "amprente": {
         "ro": {
-          "C01": "b18bca40e93f0f3c",
-          "C02": "5e328aa8705c7283",
-          "C03": "8143fc3650a9e1a3",
-          "C04": "90efcb8937703e56"
+          "C01": "b7dabe14259960be",
+          "C02": "3db7acb8daed651e",
+          "C03": "83e312197eb08b8c",
+          "C04": "7fb2ba3085c16509"
         }
       }
     },
