@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-15",
+  "construit": "2026-12-16",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -578,7 +578,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 171,
+      "afirmatii_publicate": 174,
       "titlu": {
         "ro": "Viitorul sănătății publice globale",
         "en": ""
@@ -592,7 +592,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 5,
+      "unitati_publicate": 6,
       "unitati_total": 6,
       "amprente": {
         "ro": {
@@ -600,7 +600,8 @@
           "C08": "26d72f4102814cc8",
           "C09": "432d4d8bd00b18c2",
           "C10": "d940ec98b804ca08",
-          "C11": "da5c894376c1c593"
+          "C11": "da5c894376c1c593",
+          "C12": "43a180a8a895bbc4"
         }
       }
     },
@@ -664,14 +665,15 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 4,
+      "unitati_publicate": 5,
       "unitati_total": 7,
       "amprente": {
         "ro": {
           "C01": "b7dabe14259960be",
           "C02": "63d925491166fead",
           "C03": "0a261cdf08f3a134",
-          "C04": "7fb2ba3085c16509"
+          "C04": "7fb2ba3085c16509",
+          "C05": "d041872f46584a3b"
         }
       }
     },
