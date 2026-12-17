@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-16",
+  "construit": "2026-12-17",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -412,7 +412,7 @@
     },
     {
       "cod": "SPM_MGVI_SN",
-      "pagini": 32,
+      "pagini": 34,
       "widgets": 9,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca, Facultatea de Medicină",
@@ -529,7 +529,7 @@
     },
     {
       "cod": "REZ_ISSR",
-      "pagini": 18,
+      "pagini": 19,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -607,7 +607,7 @@
     },
     {
       "cod": "OPT_DOCTORCEO",
-      "pagini": 12,
+      "pagini": 13,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
