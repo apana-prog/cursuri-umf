@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-17",
+  "construit": "2026-12-18",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -422,7 +422,7 @@
       "program": {
         "ro": "Medicină, anul VI — seria care începe la 3 decembrie 2026"
       },
-      "afirmatii_publicate": 233,
+      "afirmatii_publicate": 314,
       "titlu": {
         "ro": "Sănătate publică și management"
       },
@@ -539,7 +539,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 224,
+      "afirmatii_publicate": 251,
       "titlu": {
         "ro": "Istoria sănătății publice și a sistemului de sănătate din România",
         "en": ""
@@ -568,7 +568,7 @@
     },
     {
       "cod": "REZ_VSPG",
-      "pagini": 18,
+      "pagini": 19,
       "widgets": 0,
       "institutie": {
         "ro": "Universitatea de Medicină și Farmacie „Iuliu Hațieganu” din Cluj-Napoca",
@@ -617,7 +617,7 @@
         "ro": "Medicină, anul V, semestrul I — disciplină opțională",
         "en": "[TO COMPLETE]"
       },
-      "afirmatii_publicate": 117,
+      "afirmatii_publicate": 197,
       "titlu": {
         "ro": "Doctor CEO: Cum supraviețuiești și conduci în sistemul care te va epuiza"
       },
@@ -642,7 +642,7 @@
     },
     {
       "cod": "OPT_BIGPHARMA",
-      "pagini": 16,
+      "pagini": 17,
       "widgets": 0,
       "institutie": {
         "ro": "UMF „Iuliu Hațieganu” Cluj-Napoca",
