@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-18",
+  "construit": "2026-12-19",
   "discipline": [
     {
       "cod": "SPM_AMGIV",
@@ -578,7 +578,7 @@
         "ro": "Curs pentru medicii rezidenți (sănătate publică și management, igienă, epidemiologie)",
         "en": ""
       },
-      "afirmatii_publicate": 174,
+      "afirmatii_publicate": 204,
       "titlu": {
         "ro": "Viitorul sănătății publice globale",
         "en": ""
@@ -652,7 +652,7 @@
         "ro": "Medicină, anul II — disciplină opțională",
         "en": "[TO COMPLETE]"
       },
-      "afirmatii_publicate": 247,
+      "afirmatii_publicate": 277,
       "titlu": {
         "ro": "Big Pharma: Salvator sau Prădător? Economia și Etica Medicamentelor Tale"
       },
